@@ -2,3 +2,5 @@ docs
 .claude
 .superpowers
 .DS_Store
+.wrangler/
+version.txt
